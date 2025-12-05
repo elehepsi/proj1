@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SolutionLab Style Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Header */
+        header {
+            background-color: #0b0f2e;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        /* Logo */
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #f96c6c;
+        }
+
+        /* Dropdown */
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-btn {
+            cursor: pointer;
+        }
+
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 30px;
+            background: white;
+            color: black;
+            width: 220px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        .dropdown-menu a {
+            padding: 12px 15px;
+            display: block;
+            text-align: left;
+            color: #222;
+            font-weight: 500;
+        }
+
+        .dropdown-menu a:hover {
+            background: #f1f1f1;
+        }
+
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(to bottom right, #341e77, #6d3fcb);
+            color: white;
+            border-radius: 30px;
+            margin: 40px auto;
+            width: 85%;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .hero span {
+            color: #ff7a7a;
+        }
+
+        .hero p {
+            margin-top: 20px;
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        .cta-btn {
+            margin-top: 30px;
+            padding: 15px 30px;
+            font-size: 18px;
+            background-color: #ff7a7a;
+            border: none;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .cta-btn:hover {
+            background-color: #ff5252;
+        }
+    </style>
+
+</head>
+<body>
+
+    <header>
+        <div class="logo">DESIGNLI</div>
+
+        <nav>
+            <div class="dropdown">
+                <span class="dropdown-btn">Solutions for Founders ▼</span>
+                <div class="dropdown-menu">
+                    <a href="#">Starting From Scratch?</a>
+                    <a href="#">Recovering From a Bad Build?</a>
+                    <a href="#">Scaling What You’ve Built?</a>
+                </div>
+            </div>
+
+            <a href="#">Why Designli</a>
+            <a href="#">Success Stories</a>
+            <a href="#">Services</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+
+            <button style="padding:10px 20px; background:#ff7a7a; border:none; border-radius:10px; color:white; cursor:pointer;">
+                Schedule a Consultation
+            </button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>
+            From product idea to <span>custom<br> interactive prototype</span><br>
+            with the SolutionLab.
+        </h1>
+        
+        <p>
+            We specialize in helping early-stage founders turn bold ideas into interactive,<br>
+            custom-built prototypes that set the stage for a successful MVP.
+        </p>
+
+        <button class="cta-btn">Book Your Free MVP Strategy Call</button>
+    </section>
+
+</body>
+</html>
